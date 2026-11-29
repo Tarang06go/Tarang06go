@@ -23,4 +23,4 @@ The app has 206 focal classes, 234 soundscape outputs and 14,597 native taxa. On
 
 **Engineering:** frozen shared backbone outputs, conservative decision-level fusion, bounded FFmpeg decoding, CPU Docker deployment, recoverable concurrency, real browser verification, model checksums and auditable CSV/JSON exports. Google Research supplies Perch; Tarang and Amisha's research supplies the task-specific models and calibration.
 
-[Temporary password-protected live dashboard](https://premises-elderly-registered-notebook.trycloudflare.com) — requires the owner's PC and Docker/tunnel running; its address can expire. **This recorded demo and these permitted audio downloads work independently of that tunnel.** No model weights, restricted datasets or viewer credentials are public.
+Try a recording up to 20 seconds and 4 MiB. The dashboard runs on Vercel Hobby with a private CPU model and requires no visitor login. [Open the live dashboard](https://wildlife-ai-audio-lab.vercel.app) · [Explore saved examples](https://wildlife-ai-audio-lab.vercel.app/?examples=1).
