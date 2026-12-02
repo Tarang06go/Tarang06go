@@ -2,6 +2,8 @@
 
 I’m Tarang, a computer science student. I like building things I can put in someone’s hands, whether that’s a campus lunch order or a way to hear which species are calling in a noisy recording.
 
+My portfolio: [bytarang.me](https://bytarang.me/).
+
 <a href="https://www.linkedin.com/in/tarang-agrawal-19774b2a9/"><img src="./assets/folio/social-linkedin.svg" height="32" alt="LinkedIn" /></a> <a href="https://www.kaggle.com/tarang02agrawal"><img src="./assets/folio/social-kaggle.svg" height="32" alt="Kaggle" /></a> <a href="https://www.instagram.com/tarangunlocked/"><img src="./assets/folio/social-instagram.svg" height="32" alt="Instagram" /></a>
 
 ## Selected work
